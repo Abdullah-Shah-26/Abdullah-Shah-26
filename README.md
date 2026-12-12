@@ -3,7 +3,7 @@
 
 ## 💫 About Me
 - Hi, I'm Abdullah
-- Currently focused on Data Structures & Algorithms and Competitive Programming
+- Likes Competitive Programming, Full Stack Development, and exploring AI Agents.
 
 ## 🌐 Socials
 <a href="https://linkedin.com/in/syed-mohammed-abdullah-shah/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
